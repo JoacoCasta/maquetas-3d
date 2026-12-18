@@ -29,6 +29,6 @@ npm run dev      # servidor local de desarrollo
 npm run build    # genera dist/ listo para publicar
 ```
 
-## Publicación en GitHub Pages
+## Publicación (Google Cloud Run)
 
-El sitio compilado (`dist/`) se publica en la rama `gh-pages` del repositorio público en GitHub Pages. Cada vez que actualices `src/config/siteConfig.js` o `src/data/catalog.js`, corré `npm run build` y volvé a subir el contenido de `dist/` a `gh-pages`.
+El sitio se sirve en https://maquetas-3d.cloud.run. Tras editar `src/config/siteConfig.js` o `src/data/catalog.js`: `npm run build` y redeploy del servicio `maquetas-3d` (proyecto `second-justice-l6t0w`, región `us-east1`).

@@ -1,0 +1,82 @@
+export const SITE_CONFIG = {
+  brandName: 'Taller de Impresión 3D para Maquetas',
+  tagline:
+    'Muebles, personas, árboles y escaleras a escala para tus entregas de arquitectura y diseño.',
+  location: 'Zona de retiro a confirmar (editar en siteConfig.js)',
+  whatsappNumber: '5491100000000',
+  isPlaceholderContact: true,
+  instagramHandle: '',
+  email: '',
+  currency: 'ARS',
+  currencySymbol: '$',
+  leadTimeNote:
+    'Entrega habitual en 2 a 4 días hábiles según cantidad. Consultanos si tenés entrega urgente.',
+  defaultScale: 50,
+  defaultMaterial: 'PLA',
+  defaultColorMode: 'monocolor',
+  defaultSwatch: 'blanco-maqueta',
+  acceptedFileFormats: ['.stl', '.3mf', '.obj', '.step', '.skp', '.3dm'],
+  scales: [
+    { value: 200, label: '1:200', tag: 'Urbano', multiplier: 0.65 },
+    { value: 100, label: '1:100', tag: 'Planta', multiplier: 0.80 },
+    { value: 75, label: '1:75', tag: 'Anteproyecto', multiplier: 0.90 },
+    { value: 50, label: '1:50', tag: 'Maqueta', multiplier: 1.00 },
+    { value: 25, label: '1:25', tag: 'Detalle', multiplier: 1.65 },
+    { value: 20, label: '1:20', tag: 'Interior', multiplier: 2.15 },
+    { value: 10, label: '1:10', tag: 'Prototipo', multiplier: 3.80 },
+  ],
+  materials: [
+    {
+      id: 'PLA',
+      name: 'Estándar para maqueta (PLA)',
+      multiplier: 1.00,
+      summary: 'Acabado mate prolijo, ideal para maquetas de entrega.',
+    },
+    {
+      id: 'PETG',
+      name: 'Más resistente (PETG)',
+      multiplier: 1.15,
+      summary: 'Recomendado si trasladás mucho la maqueta o hacés prototipos.',
+    },
+    {
+      id: 'ASA',
+      name: 'Apto exterior / sol (ASA)',
+      multiplier: 1.30,
+      summary: 'Si la maqueta va a estar expuesta al sol o al calor.',
+    },
+  ],
+  colorModes: [
+    {
+      id: 'monocolor',
+      name: 'Un color',
+      multiplier: 1.00,
+      note: 'Elegí un tono uniforme clásico de maqueta.',
+    },
+    {
+      id: 'multicolor',
+      name: 'Varios colores',
+      multiplier: 1.35,
+      note: 'Combinamos dos o más colores en tu pedido según las piezas.',
+    },
+  ],
+  monocolorSwatches: [
+    { id: 'blanco-maqueta', name: 'Blanco Maqueta', hex: '#F3F1EB' },
+    { id: 'gris-cemento', name: 'Gris Cemento', hex: '#9A9893' },
+    { id: 'negro-grafito', name: 'Negro Grafito', hex: '#262523' },
+    { id: 'arena-madera', name: 'Arena / Madera', hex: '#CBB89D' },
+    { id: 'terracota', name: 'Terracota', hex: '#B5583D' },
+    { id: 'a-coordinar', name: 'A coordinar', hex: '#D8D3C8' },
+  ],
+  volumeDiscounts: [
+    { minQty: 6, rate: 0.18, label: '18% OFF (6+ uds.)' },
+    { minQty: 3, rate: 0.10, label: '10% OFF (3 a 5 uds.)' },
+  ],
+  categories: [
+    { id: 'all', label: 'Todo el catálogo' },
+    { id: 'personas', label: 'Personas y figuras' },
+    { id: 'mobiliario', label: 'Mobiliario e interiores' },
+    { id: 'urbano', label: 'Entorno urbano y vegetación' },
+    { id: 'constructivos', label: 'Elementos constructivos' },
+    { id: 'packs', label: 'Packs de entrega' },
+  ],
+};

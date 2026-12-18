@@ -2,4 +2,5 @@ node_modules/
 dist/
 workshop/
 catalogo-portable.html
+.firebaserc
 .DS_Store

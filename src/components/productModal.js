@@ -227,7 +227,8 @@ export function mountProductModal(container, { onAdded } = {}) {
     const modeButtons = SITE_CONFIG.colorModes
       .map((mode) => {
         const isActive = state.colorModeId === mode.id;
-        const labelText = mode.id === 'multicolor' ? `${mode.name} (+35%)` : mode.name;
+        const extraPct = mode.multiplier > 1 ? Math.round((mode.multiplier - 1) * 100) : 0;
+        const labelText = extraPct > 0 ? `${mode.name} (+${extraPct}%)` : mode.name;
         return `
           <button
             type="button"

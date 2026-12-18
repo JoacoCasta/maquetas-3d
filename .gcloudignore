@@ -1,0 +1,11 @@
+.git/
+.env*
+workshop/
+catalogo-portable.html
+scripts/
+.venv/
+venv/
+__pycache__/
+*.pyc
+node_modules/.cache/
+.cache/

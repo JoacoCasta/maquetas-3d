@@ -39,6 +39,12 @@ export const SITE_CONFIG = {
       summary: 'Recomendado si trasladás mucho la maqueta o hacés prototipos.',
     },
     {
+      id: 'ABS',
+      name: 'Prototipos / lijable (ABS)',
+      multiplier: 1.20,
+      summary: 'Firme y fácil de lijar o pintar, ideal para diseño industrial y terminaciones finas.',
+    },
+    {
       id: 'ASA',
       name: 'Apto exterior / sol (ASA)',
       multiplier: 1.30,
@@ -55,7 +61,7 @@ export const SITE_CONFIG = {
     {
       id: 'multicolor',
       name: 'Varios colores',
-      multiplier: 1.35,
+      multiplier: 1.15,
       note: 'Combinamos dos o más colores en tu pedido según las piezas.',
     },
   ],
